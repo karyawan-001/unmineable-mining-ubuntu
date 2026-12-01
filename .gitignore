@@ -1,0 +1,22 @@
+# Build & binary
+xmrig-src/
+build/
+xmrig-bin
+*.o
+*.a
+
+# Log & status runtime (jangan commit log)
+logs/*.log
+logs/*.log.1
+logs/*.log.2
+logs/*.log.3
+*.log
+
+# Config di repo ini hanya placeholder — JANGAN isi wallet asli di file
+# unmineable-config.conf repo, isi di /opt/unmineable-miner/ setelah install.
+# (File config ter-install di /opt/... berada di luar repo.)
+/opt/unmineable-miner/
+
+# OS
+__pycache__/
+.DS_Store
