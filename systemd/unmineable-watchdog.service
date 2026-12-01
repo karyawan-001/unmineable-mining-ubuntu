@@ -1,0 +1,6 @@
+[Unit]
+Description=Unmineable watchdog check
+
+[Service]
+Type=oneshot
+ExecStart=/opt/unmineable-miner/watchdog.sh

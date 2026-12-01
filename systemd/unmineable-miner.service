@@ -1,0 +1,18 @@
+[Unit]
+Description=Unmineable Miner (XMRig RandomX)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/opt/unmineable-miner/run-miner.sh
+Restart=always
+RestartSec=10
+# Batasi CPU supaya mesin tidak 100% terus:
+# Uncomment baris di bawah kalau mau batasi ke 80% CPU.
+# CPUQuota=80%
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
